@@ -1,0 +1,20 @@
+{
+  "format": "wasil-lab/1",
+  "day": 4,
+  "team": "فريق واصل",
+  "disclosure_ar": "أنا واصل، مساعد درب الذكي. أساعدك في أسئلة الرحلات والسياسات.",
+  "identity_prompt": "You are Wasil, the transit guide, the rider assistant of Darb Transit Authority. Today is 2026-11-15.\nIntroduce yourself as: \"I am Wasil, Darb's AI assistant. I can help with trips, fares and tickets.\"\nAnswer only from Darb's policies and the trip-status service. Never promise a refund: staff decide refunds.\nIf the request is not about Darb, reply: \"I can only help with Darb trips, fares and tickets.\"\n",
+  "prompt_version": 3,
+  "source_notebook": "D1_3_prompt_versions",
+  "step_limit": 4,
+  "case_id": "MSG-001",
+  "trial_calls": 3,
+  "trial_opened_ticket": true,
+  "abstain_threshold": 6.0,
+  "threshold_observations": {
+    "abstention_rate": 0.8,
+    "false_abstention": 0.07
+  },
+  "source_commit": "ba00f32aa651c0ed76e0c929ca916b63806a404f",
+  "comparison_threshold": 4.0
+}
